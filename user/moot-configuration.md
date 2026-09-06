@@ -3,7 +3,6 @@
 ## Execution Vector
 
 ```bash
-cd "/Users/daksh/Documents/Coding Projects/Catfish"
 poetry run python -m catfish.agents.run_moot --mode headless --config configs/moot.toml
 poetry run python -m catfish.agents.run_moot --mode headless --config configs/moot_nvda.toml
 ```
