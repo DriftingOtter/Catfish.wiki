@@ -15,6 +15,6 @@
 
 ## user
 
-- [Moot Execution](user/moot-execution)
-- [Moot Configuration](user/moot-configuration)
-- [Moot HTTP API](user/moot-api)
+- [Moot Execution](https://github.com/DriftingOtter/Catfish/wiki/moot-execution)
+- [Moot Configuration](https://github.com/DriftingOtter/Catfish/wiki/moot-configuration)
+- [Moot HTTP API](https://github.com/DriftingOtter/Catfish/wiki/moot-api)
