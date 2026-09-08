@@ -7,6 +7,8 @@
 - [run_moot.py](development/run_moot)
 - [api.py](development/api)
 - [finance_agent.py](development/finance_agent)
+- [portfolio.py](development/portfolio)
+- [live_loop.py](development/live_loop)
 - [dashboard.py](development/dashboard)
 - [digital_broker/regime_pressure.py](development/digital_broker-regime_pressure)
 - [digital_broker/hermite_signal.py](development/digital_broker-hermite_signal)
@@ -15,6 +17,6 @@
 
 ## user
 
-- [Moot Execution](https://github.com/DriftingOtter/Catfish/wiki/moot-execution)
-- [Moot Configuration](https://github.com/DriftingOtter/Catfish/wiki/moot-configuration)
-- [Moot HTTP API](https://github.com/DriftingOtter/Catfish/wiki/moot-api)
+- [Moot Execution](user/moot-execution)
+- [Moot Configuration](user/moot-configuration)
+- [Moot HTTP API](user/moot-api)

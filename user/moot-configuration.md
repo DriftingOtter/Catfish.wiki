@@ -21,7 +21,9 @@ Each `--config` path loads one isolated moot. Brokers construct separate model i
 | `[moot].paper_log_path` | string path | `runtime/paper_orders.jsonl` | File `FinanceAgent.execute` appends paper trade JSON lines to. |
 | `[moot].confidence_threshold` | float | `0.55` | Minimum weighted score required for decision `action=execute`. |
 | `[moot].min_trades_for_history` | integer | `5` | Below this trade count, trust uses `win_rate=0.5`. |
-| `[moot].order_notional` | float | `10000.0` | Dollar budget used as `shares = int(order_notional // execution_price)`. |
+| `[moot].order_notional` | float | `10000.0` | Dollar budget used as `shares = int(min(order_notional, cash) // execution_price)`. |
+| `[moot].portfolio_path` | string path | `runtime/moot_<id>/portfolio.json` | Portfolio JSON for cash, spent, live positions. |
+| `[moot].initial_balance` | float | `100000.0` | Starting cash when portfolio file is absent and CLI `--balance` is omitted. |
 | `[api].host` | string | `127.0.0.1` | Bind host when mode is `api` / `MootAPI.from_config`. |
 | `[api].port` | integer | `8080` | Bind port when mode is `api` / `MootAPI.from_config`. |
 | `[[brokers]].id` | string | required | Broker identifier in proposals and memory keys. |
